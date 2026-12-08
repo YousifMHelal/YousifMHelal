@@ -31,14 +31,12 @@ const yousif = {
     "ITI Frontend Development — React (120hrs)",
     "Harvard CS50 + SOLID Principles",
   ],
-  currentlyBuilding: "AI-powered platforms — call centers, CRMs, coaching & clinical tools",
+  currentlyBuilding: "AI-powered platforms — CRMs, coaching & clinical tools",
   funFact: "Built enterprise systems during military service — offline, no internet 💪",
 };
 ```
 
-<img src="assets/stats.svg" width="100%" alt="1,390+ commits at Electro Pi · 14 company repos · 5 flagship platforms · AR/EN full RTL"/>
-
-<br/>
+<img src="assets/stats.svg" width="100%" alt="1,390+ commits at Electro Pi · 14 company repos · 4 flagship platforms · AR/EN full RTL"/>
 
 ## 🚀 Featured Work
 
@@ -46,15 +44,32 @@ const yousif = {
 
 <table>
 <tr>
-<td colspan="2"><img src="assets/projects/node-call-center.svg" width="100%" alt="Node Call Center — agentic AI call-center platform"/></td>
+<td width="50%" valign="top">
+<img src="assets/projects/land-and-lead.jpg" width="100%" alt="Land & Lead — CRM for an AI WhatsApp real-estate sales agent"/>
+<p>Pipeline board, conversation viewer, property knowledge base and analytics for an AI agent that works real-estate leads. White-labelled as Atar &amp; Inmar.</p>
+<p><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code> <code>NextAuth</code> <code>dnd-kit</code></p>
+<sub>Full-stack · 500+ commits</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/modrb.jpg" width="100%" alt="MODRB — AI coaching platform for enterprise teams"/>
+<p>AI coaching delivered inside Microsoft Teams: a Next.js portal plus an Express API with job queues, Graph integration and emailed PDF reports.</p>
+<p><code>Next.js 16</code> <code>Express</code> <code>Prisma</code> <code>pg-boss</code> <code>MS Graph</code></p>
+<sub>Full-stack · 290+ commits</sub>
+</td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/projects/land-and-lead.svg" width="100%" alt="Land & Lead — CRM for an AI WhatsApp real-estate sales agent"/></td>
-<td width="50%"><img src="assets/projects/modrb.svg" width="100%" alt="MODRB — AI coaching platform inside Microsoft Teams"/></td>
-</tr>
-<tr>
-<td width="50%"><img src="assets/projects/medswarm.svg" width="100%" alt="Medswarm — clinical decision support dashboard and API"/></td>
-<td width="50%"><img src="assets/projects/alcamp.svg" width="100%" alt="Alcamp — two-sided hiring marketplace"/></td>
+<td width="50%" valign="top">
+<img src="assets/projects/medswarm.jpg" width="100%" alt="Medswarm — clinical decision support dashboard and API"/>
+<p>Clinical decision support over a hospital HIS: doctors review each AI suggestion and approve it before write-back. Doctor dashboard, Express API and a mock HIS.</p>
+<p><code>React 19</code> <code>Express</code> <code>Prisma</code> <code>LiveKit</code> <code>OpenAPI</code></p>
+<sub>Full-stack · 210+ commits</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/alcamp.jpg" width="100%" alt="Alcamp — two-sided hiring marketplace"/>
+<p>Two-sided hiring marketplace. One SPA for candidates, companies and admins, with live notifications over SignalR.</p>
+<p><code>React 19</code> <code>Vite</code> <code>TanStack Query</code> <code>SignalR</code> <code>TipTap</code></p>
+<sub>Frontend · 80 commits</sub>
+</td>
 </tr>
 </table>
 
@@ -62,8 +77,18 @@ const yousif = {
 
 <table>
 <tr>
-<td width="50%"><a href="https://bookified-bay.vercel.app/"><img src="assets/projects/bookified.svg" width="100%" alt="Bookified — chat with books via real-time voice"/></a></td>
-<td width="50%"><a href="https://teba-ecommerce-theta.vercel.app/"><img src="assets/projects/teba.svg" width="100%" alt="Teba — e-commerce store with admin dashboard"/></a></td>
+<td width="50%" valign="top">
+<a href="https://bookified-bay.vercel.app/"><img src="assets/projects/bookified.jpg" width="100%" alt="Bookified — chat with books via real-time voice"/></a>
+<p>AI SaaS that lets you chat with books through real-time voice conversations.</p>
+<p><code>Next.js</code> <code>MongoDB</code> <code>Gemini AI</code> <code>ElevenLabs</code></p>
+<sub><a href="https://bookified-bay.vercel.app/">Live demo ↗</a> · <a href="https://github.com/YousifMHelal/bookified">Source</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://teba-ecommerce-theta.vercel.app/"><img src="assets/projects/teba.jpg" width="100%" alt="Teba — e-commerce store with admin dashboard"/></a>
+<p>Full e-commerce store with an admin dashboard, authentication and Algolia-powered search.</p>
+<p><code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>NextAuth</code> <code>Algolia</code></p>
+<sub><a href="https://teba-ecommerce-theta.vercel.app/">Live demo ↗</a> · <a href="https://github.com/YousifMHelal/teba-ecommerce">Source</a></sub>
+</td>
 </tr>
 </table>
 
@@ -78,8 +103,7 @@ const yousif = {
 ## 📊 GitHub Activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YousifMHelal&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=22d3ee&text_color=c9d1d9" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=YousifMHelal&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9&langs_count=6" height="165"/>
+<img src="https://streak-stats.demolab.com?user=YousifMHelal&card_width=820&card_height=190&background=0d1117&border=21262d&stroke=30363d&ring=22d3ee&fire=60a5fa&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=22d3ee&sideLabels=8b949e&dates=6e7681&border_radius=16" width="100%" alt="GitHub contribution streak"/>
 </div>
 
 <br/>
